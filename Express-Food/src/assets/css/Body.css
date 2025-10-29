@@ -1,0 +1,108 @@
+/* Body.css */
+
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  padding: 2rem;
+  max-width: 85%;
+  margin: 0 auto;
+}
+
+.button-container {
+  display: flex;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.filter-button {
+  background-color: #f0f0f0;
+  color: #333;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  padding: 0.5rem 1rem;
+  margin: 0 0.5rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.filter-button:hover {
+  background-color: #e0e0e0;
+}
+
+.error-container {
+  padding: 2rem;
+  text-align: center;
+  color: #ff4d4f;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.error-container ol {
+  text-align: left;
+  display: inline-block;
+  margin: 1rem auto;
+}
+
+.error-container li {
+  margin-bottom: 0.5rem;
+}
+
+.search-bar{
+  display: flex;
+  justify-content: space-between;
+  margin: 0 0.5rem;
+}
+
+
+/* online status */
+
+.error-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh; 
+  text-align: center;
+  padding: 2rem;
+  background-color: #f8f9fa;
+  color: #343a40;
+}
+
+.error-container h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #dc3545; 
+}
+
+.error-container p {
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+  color: #6c757d;
+}
+
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.error-container {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+
+.error-container button {
+  padding: 0.75rem 1.5rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.error-container button:hover {
+  background-color: #0056b3;
+}

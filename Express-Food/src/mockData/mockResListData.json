@@ -1,0 +1,302 @@
+{
+  "statusCode": 0,
+  "data": {
+    "statusMessage": "done successfully",
+    "pageOffset": {},
+    "cards": [
+      {
+        "card": {
+          "card": {
+            "id": "top_brands_for_you",
+            "gridElements": {
+              "infoWithStyle": {
+                "restaurants": [
+                  {
+                    "info": {
+                      "id": "492267",
+                      "name": "Chinese Wok",
+                      "cloudinaryImageId": "e0839ff574213e6f35b3899ebf1fc597",
+                      "cuisines": ["Chinese", "Asian", "Tibetan", "Desserts"],
+                      "avgRating": 4,
+                      "sla": {"deliveryTime": 35},
+                      "costForTwo": "₹400 for two",
+                      "veg": null,
+                      "availability": {"opened": true},
+                      "areaName": "Kondapur"
+                    }
+                  },
+                  {
+                    "info": {
+                      "id": "447828",
+                      "name": "Pizza Hut",
+                      "cloudinaryImageId": "42a15f7c-119a-4537-a311-35df0394ec7a_447828",
+                      "cuisines": ["Pizzas"],
+                      "avgRating": 4.1,
+                      "sla": {"deliveryTime": 25},
+                      "costForTwo": "₹400 for two",
+                      "veg": null,
+                      "availability": {"opened": true},
+                      "areaName": "KPHB"
+                    }
+                  },
+                  {
+                    "info": {
+                      "id": "363720",
+                      "name": "Domino's Pizza",
+                      "cloudinaryImageId": "f1c0cb98-7152-45fa-b23e-af231c89d212_363720",
+                      "cuisines": ["Pizzas", "Italian", "Pastas", "Desserts"],
+                      "avgRating": 4.3,
+                      "sla": {"deliveryTime": 30},
+                      "costForTwo": "₹400 for two",
+                      "veg": null,
+                      "availability": {"opened": true},
+                      "areaName": "Kukatpally"
+                    }
+                  },
+                  {
+                    "info": {
+                      "id": "8062",
+                      "name": "Burger King",
+                      "cloudinaryImageId": "ffa0c737-9257-4fe4-942c-11977295ae3c_8062",
+                      "cuisines": ["Burgers", "American"],
+                      "avgRating": 4.1,
+                      "sla": {"deliveryTime": 42},
+                      "costForTwo": "₹350 for two",
+                      "veg": null,
+                      "availability": {"opened": true},
+                      "areaName": "Kukatpally"
+                    }
+                  },
+                  {
+                    "info": {
+                      "id": "156452",
+                      "name": "The Good Bowl",
+                      "cloudinaryImageId": "d4beddac-8e93-46c5-a8a1-3739f4b99227_156452",
+                      "cuisines": ["Biryani", "Pastas", "Punjabi", "Desserts", "Beverages"],
+                      "avgRating": 4.1,
+                      "sla": {"deliveryTime": 29},
+                      "costForTwo": "₹300 for two",
+                      "veg": null,
+                      "availability": {"opened": true},
+                      "areaName": "Kukatpally"
+                    }
+                  },
+                  {
+                    "info": {
+                      "id": "832053",
+                      "name": "NIC Ice Creams",
+                      "cloudinaryImageId": "1a6db62e-6680-43c7-b9bc-6d51105ccb87_832053",
+                      "cuisines": ["Ice Cream", "Desserts"],
+                      "avgRating": 4.6,
+                      "sla": {"deliveryTime": 22},
+                      "costForTwo": "₹150 for two",
+                      "veg": true,
+                      "availability": {"opened": true},
+                      "areaName": "Kukatpally"
+                    }
+                  },
+                  {
+                    "info": {
+                      "id": "14989",
+                      "name": "Faasos - Wraps, Rolls & Shawarma",
+                      "cloudinaryImageId": "4246b4d5-6b1a-40f3-8544-3f8973260e52_14989",
+                      "cuisines": ["Kebabs", "Fast Food", "Snacks", "American", "Healthy Food", "Desserts", "Beverages"],
+                      "avgRating": 3.8,
+                      "sla": {"deliveryTime": 31},
+                      "costForTwo": "₹300 for two",
+                      "veg": null,
+                      "availability": {"opened": true},
+                      "areaName": "Kukatpally"
+                    }
+                  },
+                  {
+                    "info": {
+                      "id": "23696",
+                      "name": "McDonald's",
+                      "cloudinaryImageId": "5e38407d-d143-4c07-9e1e-98cbfabd98ac_23696",
+                      "cuisines": ["Burgers", "Beverages", "Cafe", "Desserts"],
+                      "avgRating": 4.3,
+                      "sla": {"deliveryTime": 19},
+                      "costForTwo": "₹400 for two",
+                      "veg": null,
+                      "availability": {"opened": true},
+                      "areaName": "Kukatpally"
+                    }
+                  },
+                  {
+                    "info": {
+                      "id": "489242",
+                      "name": "Big Bowl",
+                      "cloudinaryImageId": "deff0d02-ca1d-4ef9-9d62-b0cbeabf33d3_489242",
+                      "cuisines": ["Chinese", "Tibetan", "Desserts"],
+                      "avgRating": 3.9,
+                      "sla": {"deliveryTime": 34},
+                      "costForTwo": "₹300 for two",
+                      "veg": null,
+                      "availability": {"opened": true},
+                      "areaName": "Kukatpally"
+                    }
+                  },
+                  {
+                    "info": {
+                      "id": "650846",
+                      "name": "Kwality Walls Ice Cream and More",
+                      "cloudinaryImageId": "558ecdec-88de-4d27-94fa-dfeccd817c73_650846",
+                      "cuisines": ["Desserts", "Ice Cream", "Ice Cream Cakes"],
+                      "avgRating": 4.6,
+                      "sla": {"deliveryTime": 22},
+                      "costForTwo": "₹150 for two",
+                      "veg": true,
+                      "availability": {"opened": true},
+                      "areaName": "Kukatpally"
+                    }
+                  },
+                  {
+                    "info": {
+                      "id": "35538",
+                      "name": "Sweet Truth - Cake and Desserts",
+                      "cloudinaryImageId": "42eae47e-f596-42c6-8eeb-b20b308073fc_35538",
+                      "cuisines": ["Desserts", "Ice Cream", "Bakery", "Beverages"],
+                      "avgRating": 4.3,
+                      "sla": {"deliveryTime": 41},
+                      "costForTwo": "₹250 for two",
+                      "veg": null,
+                      "availability": {"opened": true},
+                      "areaName": "Kukatpally"
+                    }
+                  },
+                  {
+                    "info": {
+                      "id": "266095",
+                      "name": "Scoops Ice Cream",
+                      "cloudinaryImageId": "mw36e8ojyjl94mmkii5h",
+                      "cuisines": ["Ice Cream", "Desserts"],
+                      "avgRating": 4.6,
+                      "sla": {"deliveryTime": 22},
+                      "costForTwo": "₹200 for two",
+                      "veg": true,
+                      "availability": {"opened": true},
+                      "areaName": "Kukatpally"
+                    }
+                  },
+                  {
+                    "info": {
+                      "id": "581690",
+                      "name": "Cheesecakes By CakeZone",
+                      "cloudinaryImageId": "37dfdd37-c88c-453c-a76d-76fc50439f9d_581690",
+                      "cuisines": ["Desserts", "Bakery", "Beverages", "Sweets", "Ice Cream", "Juices", "Bengali"],
+                      "avgRating": 3.8,
+                      "sla": {"deliveryTime": 36},
+                      "costForTwo": "₹250 for two",
+                      "veg": null,
+                      "availability": {"opened": true},
+                      "areaName": "Kukatpally"
+                    }
+                  },
+                  {
+                    "info": {
+                      "id": "832054",
+                      "name": "Grameen Kulfi",
+                      "cloudinaryImageId": "c1296a8c-32a3-4e55-a580-d329463a0eca_832054",
+                      "cuisines": ["Ice Cream", "Desserts"],
+                      "avgRating": 4.6,
+                      "sla": {"deliveryTime": 34},
+                      "costForTwo": "₹120 for two",
+                      "veg": true,
+                      "availability": {"opened": true},
+                      "areaName": "Kondapur"
+                    }
+                  },
+                  {
+                    "info": {
+                      "id": "4123",
+                      "name": "Hotel Sitara Grand - Dhanturi Group of hotels",
+                      "cloudinaryImageId": "o7bpk54rns2rygy39myq",
+                      "cuisines": ["Biryani", "Chinese", "South Indian", "Tandoor"],
+                      "avgRating": 4,
+                      "sla": {"deliveryTime": 24},
+                      "costForTwo": "₹300 for two",
+                      "veg": null,
+                      "availability": {"opened": true},
+                      "areaName": "Kukatpally"
+                    }
+                  },
+                  {
+                    "info": {
+                      "id": "62865",
+                      "name": "LunchBox - Meals and Thalis",
+                      "cloudinaryImageId": "db9c215c-1703-4dc4-b37e-036848dc4321_62865",
+                      "cuisines": ["Thalis", "North Indian", "Biryani"],
+                      "avgRating": 4.2,
+                      "sla": {"deliveryTime": 30},
+                      "costForTwo": "₹300 for two",
+                      "veg": null,
+                      "availability": {"opened": true},
+                      "areaName": "Kukatpally"
+                    }
+                  },
+                  {
+                    "info": {
+                      "id": "769065",
+                      "name": "Baskin Robbins - Ice Cream Desserts",
+                      "cloudinaryImageId": "401e498f-d2ab-459b-8f33-1c29074f81b7_769065",
+                      "cuisines": ["Desserts", "Ice Cream"],
+                      "avgRating": 4.6,
+                      "sla": {"deliveryTime": 53},
+                      "costForTwo": "₹250 for two",
+                      "veg": null,
+                      "availability": {"opened": true},
+                      "areaName": "Kukatpally"
+                    }
+                  },
+                  {
+                    "info": {
+                      "id": "617598",
+                      "name": "KFC",
+                      "cloudinaryImageId": "df1a6bc6-56aa-4580-a88e-581767ab589b_617598",
+                      "cuisines": ["Burgers", "Fast Food", "Rolls & Wraps"],
+                      "avgRating": 4.2,
+                      "sla": {"deliveryTime": 25},
+                      "costForTwo": "₹400 for two",
+                      "veg": null,
+                      "availability": {"opened": true},
+                      "areaName": "KPHB"
+                    }
+                  },
+                  {
+                    "info": {
+                      "id": "65481",
+                      "name": "Tipsy Topsy Bakers",
+                      "cloudinaryImageId": "tmvpc8il6lgwi7y3scvj",
+                      "cuisines": ["Chinese", "Italian", "Desserts", "Bakery"],
+                      "avgRating": 4.1,
+                      "sla": {"deliveryTime": 30},
+                      "costForTwo": "₹250 for two",
+                      "veg": null,
+                      "availability": {"opened": true},
+                      "areaName": "Kukatpally"
+                    }
+                  },
+                  {
+                    "info": {
+                      "id": "58773",
+                      "name": "Indulge Ice Cream By Almond House",
+                      "cloudinaryImageId": "6a113356-a638-4fe0-8935-2f8565f80fbe_58773",
+                      "cuisines": ["Ice Cream", "Desserts"],
+                      "avgRating": 4.7,
+                      "sla": {"deliveryTime": 22},
+                      "costForTwo": "₹200 for two",
+                      "veg": true,
+                      "availability": {"opened": true},
+                      "areaName": "Kukatpally"
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+}

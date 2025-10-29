@@ -1,0 +1,122 @@
+    [
+    {
+        "id": "1068",
+        "title": "Box Eat by Rice Bowl",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/4b9596bf72e9f9934bdc6104f5fe7fb8",
+        "description": "North Indian, South Indian",
+        "rating": 4.1,
+        "area": "Downtown",
+        "deliveryTime": 25,
+        "costForTwo": "₹300 for two",
+        "veg": true,
+        "isOpen": true
+    },
+    {
+        "id": "11114",
+        "title": "Pizza Hut",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/9/23c99387-9f63-485c-b2ee-26ad6d7e131a_11114.jpg",
+        "description": "Pizzas",
+        "rating": 4.2,
+        "area": "Midtown",
+        "deliveryTime": 30,
+        "costForTwo": "₹500 for two",
+        "veg": false,
+        "isOpen": true
+    },
+    {
+        "id": "617598",
+        "title": "KFC",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/9/df1a6bc6-56aa-4580-a88e-581767ab589b_617598.JPG",
+        "description": "Burgers, Fast Food, Rolls & Wraps",
+        "rating": 4.2,
+        "area": "Food Court",
+        "deliveryTime": 20,
+        "costForTwo": "₹450 for two",
+        "veg": false,
+        "isOpen": true
+    },
+    {
+        "id": "449561",
+        "title": "La Pino'z Pizza",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/qs4gznodwqg3ydj9hlpf",
+        "description": "Pizzas, Pastas, Italian, Desserts, Beverages",
+        "rating": 4.1,
+        "area": "Mall Road",
+        "deliveryTime": 35,
+        "costForTwo": "₹600 for two",
+        "veg": false,
+        "isOpen": true
+    },
+    {
+        "id": "654897",
+        "title": "Huber & Holly",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/7/d57ea8e8-ba7d-4fe8-bdfe-2f816a4e2f43_654897.jpg",
+        "description": "Ice Cream, Pizzas, Dessert, Cakes",
+        "rating": 4.3,
+        "area": "Lakeside",
+        "deliveryTime": 40,
+        "costForTwo": "₹350 for two",
+        "veg": true,
+        "isOpen": true
+    },
+    {
+        "id": "20346",
+        "title": "Subway",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/21/89eeafe9-760b-42a2-94b4-abeb8db8e4a5_20346.JPG",
+        "description": "Sandwich, Salads, Wrap, Healthy Food",
+        "rating": 4.3,
+        "area": "Business District",
+        "deliveryTime": 25,
+        "costForTwo": "₹400 for two",
+        "veg": false,
+        "isOpen": true
+    },
+    {
+        "id": "298300",
+        "title": "WarmOven Cake & Desserts",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/9/d44b4cae-5218-49a6-8e55-76e44f3b0235_298300.JPG",
+        "description": "Bakery, Desserts, Ice Cream, Beverages, Cakes",
+        "rating": 4.0,
+        "area": "Central Avenue",
+        "deliveryTime": 45,
+        "costForTwo": "₹250 for two",
+        "veg": true,
+        "isOpen": true
+    },
+    {
+        "id": "192279",
+        "title": "McCafe by McDonald's",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/9/c5fd465f-c43c-4001-8886-33d3378d25c8_192279.jpg",
+        "description": "Beverages, Desserts",
+        "rating": 4.5,
+        "area": "High Street",
+        "deliveryTime": 15,
+        "costForTwo": "₹200 for two",
+        "veg": false,
+        "isOpen": true
+    },
+    {
+        "id": "162484",
+        "title": "Lo! - Low Carb and Keto Foods",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/xk521bn3kaw3egn3shfr",
+        "description": "Healthy Food, Keto, North Indian, Continental",
+        "rating": 4.4,
+        "area": "Health Zone",
+        "deliveryTime": 30,
+        "costForTwo": "₹500 for two",
+        "veg": true,
+        "isOpen": true
+    },
+    {
+        "id": "657377",
+        "title": "Go Zero Ice Creams & Desserts",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/9/7e28accb-12d6-4e73-a3db-5b2cf182b922_657377.JPG",
+        "description": "Ice Cream, Desserts, Healthy Food",
+        "rating": 4.1,
+        "area": "Sweets Corner",
+        "deliveryTime": 35,
+        "costForTwo": "₹300 for two",
+        "veg": true,
+        "isOpen": true
+    }
+    ]

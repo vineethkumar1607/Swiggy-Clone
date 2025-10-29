@@ -1,0 +1,132 @@
+/* Card Wrapper Styles */
+.card-wrapper {
+  position: relative;
+  margin: 1rem;
+  width: 100%;
+}
+
+/* Open Badge */
+.open-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #00b14f;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: bold;
+  z-index: 2;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Card Link */
+.card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  height: 100%;
+}
+
+/* Card Container */
+.card {
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: 0 0.25rem 0.5rem rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  transition: transform 0.2s ease-in-out;
+  height: 100%;
+}
+
+.card:hover {
+  transform: scale(0.95);
+  box-shadow: 0 0.375rem 0.75rem rgba(0, 0, 0, 0.15);
+}
+
+/* Card Image */
+.card-image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+/* Card Content */
+.card-content {
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.card-title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #282c3f;
+  line-height: 1.2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.card-description {
+  margin: 0.5rem 0 0;
+  font-size: 0.8rem;
+  color: #686b78;
+  line-height: 1.4;
+  flex-grow: 1;
+}
+
+/* Card Footer */
+.card-footer {
+  margin-top: 0.75rem;
+}
+
+.card-rating {
+  display: flex;
+  align-items: center;
+  font-size: 0.8rem;
+  color: #ff9f00;
+}
+
+.card-rating svg {
+  margin-right: 0.3rem;
+  width: 0.8rem;
+  height: 0.8rem;
+}
+
+/* Responsive Layout */
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  padding: 2rem;
+  max-width: 85%;
+  margin: 0 auto;
+}
+
+@media (min-width: 1201px) {
+  .card-wrapper {
+    width: calc(25% - 2rem);
+  }
+}
+
+@media (max-width: 1200px) and (min-width: 901px) {
+  .card-wrapper {
+    width: calc(33.33% - 2rem);
+  }
+}
+
+@media (max-width: 900px) and (min-width: 601px) {
+  .card-wrapper {
+    width: calc(50% - 2rem);
+  }
+}
+
+@media (max-width: 600px) {
+  .card-wrapper {
+    width: calc(100% - 2rem);
+  }
+}

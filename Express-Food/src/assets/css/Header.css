@@ -1,0 +1,116 @@
+/* Base Styles */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2.5rem;
+  background-color: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo-container .logo {
+  height: 3rem;
+  transition: transform 0.2s ease;
+}
+
+.logo-container .logo:hover {
+  transform: scale(1.03);
+}
+
+/* Navigation List */
+.nav-list {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Text Links */
+.nav-item .nav-link {
+  color: #333;
+  font-weight: 600;
+  text-decoration: none;
+  position: relative;
+  padding: 0.5rem 0;
+  transition: color 0.2s ease;
+}
+
+.nav-item .nav-link:hover {
+  color: #fc8019; /* Swiggy orange */
+}
+
+.nav-item .nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #fc8019;
+  transition: width 0.3s ease;
+}
+
+.nav-item .nav-link:hover::after {
+  width: 100%;
+}
+
+/* Icon Items */
+.nav-icon-item {
+  display: flex;
+  align-items: center;
+}
+
+.nav-icon {
+  color: #333;
+  padding: 0.5rem;
+  transition: all 0.2s ease;
+  position: relative;
+  display: flex;
+}
+
+.nav-icon:hover {
+  color: #fc8019;
+  transform: translateY(-1px);
+}
+
+/* Cart Counter */
+.cart-count {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background-color: #fc8019;
+  color: white;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  font-weight: bold;
+}
+
+/* Active State */
+[aria-current="page"] {
+  color: #fc8019;
+}
+
+[aria-current="page"]::after {
+  width: 100%;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .header {
+    padding: 1rem;
+  }
+  
+  .nav-list {
+    gap: 1rem;
+  }
+}

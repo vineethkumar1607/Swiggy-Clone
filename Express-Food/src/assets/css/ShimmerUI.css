@@ -1,0 +1,41 @@
+.shimmer-card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+    padding: 1rem;
+  }
+  
+  .shimmer-card {
+    background-color: #f0f0f0;
+    border-radius: 8px;
+    overflow: hidden;
+    animation: shimmer 1.5s infinite linear;
+  }
+  
+  .shimmer-card-image {
+    height: 200px;
+    background: linear-gradient(90deg, #f0f0f0, #e0e0e0, #f0f0f0);
+    background-size: 200% 100%;
+  }
+  
+  .shimmer-card-title,
+  .shimmer-card-description {
+    height: 20px;
+    background: linear-gradient(90deg, #f0f0f0, #e0e0e0, #f0f0f0);
+    background-size: 200% 100%;
+    margin: 0.75rem;
+  }
+  
+  .shimmer-card-description {
+    height: 16px;
+    margin-bottom: 0.75rem;
+  }
+  
+  @keyframes shimmer {
+    0% {
+      background-position: 200% 0;
+    }
+    100% {
+      background-position: -200% 0;
+    }
+  }
